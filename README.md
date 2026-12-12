@@ -30,7 +30,7 @@ I am a passionate **Full-Stack Web Developer** and the founder of **ALFAIZ Web A
 * **Fiverr:** [Hire me for Laravel & Web Dev Services](https://www.fiverr.com/s/50bEP6E)
 * **YouTube:** [@alfaizwebagency](https://youtube.com/@alfaizwebagency)
 * **LinkedIn:** [Baitulhassan Shaikh](linkedin.com/in/alfaiz-web-aggency-9a6088423)
-* **LinkedIn:** [instagramcontent](https://www.instagram.com/alfaizweb/) 
+* **Instagram:** [instagramcontent](https://www.instagram.com/alfaizweb/) 
 
 ---
 *“Building scalable web architecture and turning innovative ideas into reality.”*
